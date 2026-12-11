@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "Rethinking Inference for Agent Swarms"
-date: 2026-12-10
+date: 2026-12-11
 description: "As agents take on longer tasks in larger swarms, inference faces a new scaling problem: context must persist
               across calls, bursts of work must share finite resources, and one slow dependency can delay an entire task.
               Where should computation run, when should state move, and how much specialization can a serving system afford?"
 categories: [LLM inference, inference serving, KV cache, AI infrastructure, agents]
 author: Arun Kejariwal
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 <div class="toc-holder"><nav class="toc-rail" aria-label="Contents"><p class="toc-title">Contents</p><ol><li class="toc-l1"><a href="#stack">The Inference Stack</a></li><li class="toc-l1"><a href="#facets">Engines ↔ Models</a></li><li class="toc-l1"><a href="#open">One Model, Many Deployments</a></li><li class="toc-l1"><a href="#optimizations">Current Optimizations</a></li><li class="toc-l1"><a href="#tradespace">Trade Space</a></li><li class="toc-l1"><a href="#choose">Design Selection and Composability</a></li><li class="toc-l1"><a href="#challenges">Challenges</a></li><li class="toc-l2"><a href="#ch-limits">Constraints That Bind Today</a></li><li class="toc-l2"><a href="#ch-tradeoffs">Every Gain Has a Price</a></li><li class="toc-l2"><a href="#ch-swarm">Serving the Swarm</a></li><li class="toc-l1"><a href="#ch-opps">Opportunities</a></li><li class="toc-l1"><a href="#appendix">Appendix</a></li><li class="toc-l2"><a href="#app-engines">A. Engine Support</a></li></ol></nav></div>

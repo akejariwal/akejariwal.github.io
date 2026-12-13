@@ -18,7 +18,7 @@ author: Arun Kejariwal
 last_modified_at: 2026-12-13
 ---
 
-<p class="wrap-host"><span class="fig-drop-r" aria-hidden="true"></span><span class="fig-float-right" id="fig-chain"><img src="{{ site.baseurl }}/assets/images/musings/i-dont-know_broken-chain.svg" width="600" height="258" alt="A steel chain whose middle link has snapped open." decoding="async"></span>A few years back, Sheryl Sandberg (ex-COO of Facebook/<wbr>Meta) had hosted a meeting for managers. Being new to the company at the time and having not heard her speak in person, I eagerly showed up. One of her remarks that has stayed with me was that as one grows in the corporate ladder, the more dependent one becomes on others (as one is drifted away from the details and due to growth in scope) and consequently, one may feel more vulnerable. She encouraged the leaders in the room to acknowledge ‘not knowing’ and reaching out to those who do know and learn from them. This message was also echoed by Andy Grove in <em>“<a href="https://www.amazon.com/Only-Paranoid-Survive-Exploit-Challenge-ebook/dp/B0036S4B2G" title="Only the Paranoid Survive: How to Exploit the Crisis Points That Challenge Every Company (Andrew S. Grove), on Amazon" target="_blank" rel="noopener">Only The Paranoid Survive</a>”</em> (btw, it’s a #MustRead):</p>
+<p class="wrap-host"><span class="fig-drop-r" aria-hidden="true"></span><span class="fig-float-right" id="fig-chain"><a class="plot-zoom" href="{{ site.baseurl }}/assets/images/musings/i-dont-know_broken-chain.jpg" aria-label="Enlarge the picture"><img src="{{ site.baseurl }}/assets/images/musings/i-dont-know_broken-chain.jpg" width="3840" height="2561" alt="A steel chain whose middle link has snapped open." decoding="async"></a></span>A few years back, Sheryl Sandberg (ex-COO of Facebook/<wbr>Meta) had hosted a meeting for managers. Being new to the company at the time and having not heard her speak in person, I eagerly showed up. One of her remarks that has stayed with me was that as one grows in the corporate ladder, the more dependent one becomes on others (as one is drifted away from the details and due to growth in scope) and consequently, one may feel more vulnerable. She encouraged the leaders in the room to acknowledge ‘not knowing’ and reaching out to those who do know and learn from them. This message was also echoed by Andy Grove in <em>“<a href="https://www.amazon.com/Only-Paranoid-Survive-Exploit-Challenge-ebook/dp/B0036S4B2G" title="Only the Paranoid Survive: How to Exploit the Crisis Points That Challenge Every Company (Andrew S. Grove), on Amazon" target="_blank" rel="noopener">Only The Paranoid Survive</a>”</em> (btw, it’s a #MustRead):</p>
 
 <blockquote class="exec"><p><em>Admitting that you need to learn something new is always difficult. It is even harder if you are a senior manager who is accustomed to the automatic deference which people accord you owing to your position. But if you don’t fight it, that very deference may become a wall that isolates you from learning new things. It all takes self-discipline.</em></p></blockquote>
 
@@ -56,6 +56,11 @@ last_modified_at: 2026-12-13
 </li></ul>
 </div></div>
 
+<div class="plot-lightbox" id="plot-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged picture. Press Escape or click to close." hidden>
+  <button type="button" class="plot-lightbox-close" aria-label="Close">&times;</button>
+  <img id="plot-lightbox-img" src="data:," alt="" hidden>
+</div>
+
 <style>
 /* ---------- type: the blog's own (Arial 16px), as in the other posts ---------- */
 .post-content { font-family: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif; font-size: 16px; color: #000; }
@@ -87,7 +92,10 @@ last_modified_at: 2026-12-13
 /* ---------- the picture: right, from the paragraph's second line, text wrapping on its left (as in the PDF) ---------- */
 .post-content .fig-drop-r { float: right; width: 0; height: 1.5em; }
 .post-content .fig-float-right { float: right; clear: right; width: 34%; margin: 3px 0 4px 16px; line-height: 0; }
-.post-content .fig-float-right img { display: block; width: 100%; height: auto; border-radius: 2px; }
+/* framed as in the PDF: the photo's full width, cropped top and bottom to 2.32 : 1 around the chain; its white
+   backdrop takes on the page's colour (#fdfdfd), as the header logo does */
+.post-content .fig-float-right img { display: block; width: 100%; height: auto; aspect-ratio: 2.32 / 1; object-fit: cover; object-position: 50% 58.8%; mix-blend-mode: multiply; }
+.post-content a.plot-zoom { display: block; line-height: 0; cursor: zoom-in; }
 
 /* ---------- pop-up (the note) ---------- */
 html.pop-open { overflow: hidden; }
@@ -104,6 +112,13 @@ html.pop-open { overflow: hidden; }
 .post-content .popup.note ul.notes > li.fn > :last-child { margin-bottom: 2px; }
 .post-content .popup.note sup.fn-mark { font-size: 0.75em; line-height: 0; vertical-align: super; margin-right: 3px; }
 
+/* ---------- enlarged picture ---------- */
+.plot-lightbox { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; background: rgba(17, 17, 17, 0.78); cursor: zoom-out; }
+.plot-lightbox[hidden] { display: none; }
+.plot-lightbox img { width: min(92vw, 1760px); height: auto; max-height: 92vh; object-fit: contain; background: #ffffff; border-radius: 4px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45); }
+.plot-lightbox img[hidden] { display: none; }
+.plot-lightbox-close { position: absolute; top: 10px; right: 18px; border: 0; background: none; color: #ffffff; font: 36px/1 Arial, sans-serif; cursor: pointer; }
+
 /* ---------- narrow screens: the picture stops floating and sits on its own, centred ---------- */
 @media screen and (max-width: 680px) {
   .post-content .fig-drop-r { display: none; }
@@ -114,6 +129,7 @@ html.pop-open { overflow: hidden; }
   .post-content .popup { padding: 52px 6px 20px 6px; }
   .post-content .popup-card { padding: 12px 16px 18px 16px; }
   .post-content .popup.note .popup-card { padding: 12px 16px 10px 16px; }
+  .plot-lightbox img { width: 96vw; }
 }
 </style>
 
@@ -132,6 +148,7 @@ html.pop-open { overflow: hidden; }
       title.style.fontSize = size + 'px';
       var oneLine = function () { return title.getBoundingClientRect().height < size * 1.5; };
       while (!oneLine() && size > 22) { size -= 0.5; title.style.fontSize = size + 'px'; }
+      title.style.fontSize = (size * 0.85) + 'px';   /* then 85% of the size that fits on one line */
     };
     fit();
     window.addEventListener('resize', fit);
@@ -181,7 +198,7 @@ html.pop-open { overflow: hidden; }
       if (e.defaultPrevented || e.button) { return; }
       if (e.target.closest && e.target.closest('.popup-close')) { e.preventDefault(); closeTop(); return; }
       var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
-      if (a) {
+      if (a && !a.classList.contains('plot-zoom')) {
         var t = targetOf(a.getAttribute('href'));
         if (!t) { return; }
         var p = of(t);
@@ -203,8 +220,39 @@ html.pop-open { overflow: hidden; }
     };
   })();
 
+  /* Enlarge: the picture opens in a centred viewer; Escape or a click closes it */
+  var box = document.getElementById('plot-lightbox');
+  var big = document.getElementById('plot-lightbox-img');
+  var opener = null;
+  function closeBox() {
+    if (!box || box.hidden) { return false; }
+    box.hidden = true;
+    big.removeAttribute('src'); big.hidden = true;
+    root.style.overflow = '';
+    if (opener) { try { opener.focus({ preventScroll: true }); } catch (err) { opener.focus(); } opener = null; }
+    return true;
+  }
+  if (box && big) {
+    document.body.appendChild(box);   /* so no ancestor can clip or offset it */
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest ? e.target.closest('a.plot-zoom') : null;
+      if (!link) { return; }
+      e.preventDefault();
+      var img = link.querySelector('img');
+      opener = link;
+      /* the viewer shows the picture's own image, uncropped */
+      big.src = img ? (img.currentSrc || img.src) : link.href;
+      big.alt = img ? img.alt : '';
+      big.hidden = false;
+      box.hidden = false;
+      root.style.overflow = 'hidden';
+      box.querySelector('.plot-lightbox-close').focus();
+    });
+    box.addEventListener('click', function () { closeBox(); });
+  }
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') { return; }
+    if (closeBox()) { e.preventDefault(); return; }
     if (POP.top()) { e.preventDefault(); POP.closeTop(); }
   });
 

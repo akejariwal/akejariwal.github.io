@@ -272,7 +272,7 @@ Profile-guided code layout predates BOLT; later systems lay code out at link tim
 
 /* Post title: no-JS fallback size that keeps the title on one line; the script below fine-tunes it */
 @media screen and (min-width: 801px) {
-  .post-header .post-title { font-size: 27px; white-space: normal; }
+  .post-header .post-title { font-size: 20.25px; white-space: normal; }
 }
 
 /* TL;DR: the label sits close to its text; a short gap before the animation */
@@ -348,6 +348,7 @@ Profile-guided code layout predates BOLT; later systems lay code out at link tim
     title.style.fontSize = size + 'px';
     var oneLine = function () { return title.getBoundingClientRect().height < size * 1.5; };
     while (!oneLine() && size > 22) { size -= 0.5; title.style.fontSize = size + 'px'; }
+    title.style.fontSize = (size * 0.75) + 'px';   /* then 75% of the size that fits on one line */
   };
   fit();
   window.addEventListener('resize', fit);

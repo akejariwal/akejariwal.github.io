@@ -8,3 +8,4 @@
 
   ## Pages
   - [Publications](https://akejariwal.github.io/publications/)
+  - [Musings](https://akejariwal.github.io/musings/)

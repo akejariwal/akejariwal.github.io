@@ -5,6 +5,7 @@ title: Blog
 
 <div class="post-feed">
   {% for post in site.posts %}
+    {% if post.categories contains "musings" %}{% continue %}{% endif %}
     <article class="post-card">
       <h2 class="post-card-title">
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>

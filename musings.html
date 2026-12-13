@@ -1,0 +1,31 @@
+---
+layout: default
+title: Musings
+permalink: /musings/
+---
+
+<h1 id="musings">Musings</h1>
+
+<div class="post-feed musings-feed">
+  {% for post in site.posts %}
+    {% if post.categories contains "musings" %}
+    <article class="post-card">
+      <h2 class="post-card-title">
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </h2>
+
+      <div class="post-card-date">
+        <em>{{ post.date | date: "%B %d, %Y" }}</em>
+      </div>
+
+      <div class="post-card-excerpt">
+        {{ post.description | markdownify }}
+      </div>
+
+      <div class="post-card-readmore">
+        <a class="read-more-link" href="{{ post.url | relative_url }}">READ MORE</a>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+</div>

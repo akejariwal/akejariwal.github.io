@@ -4,8 +4,8 @@ title: "If I Had More Time, I Would Have Written Shorter"
 date: 2023-05-04
 description: "Akin to intentional listening, writing helps with understanding and clarity, as Hunter S. Thompson had
               remarked: <em>“I find that by putting things in writing I can understand them and see them a little more
-              objectively”</em>. In a recent LinkedIn post (<a href='https://lnkd.in/gHwdM2ZB' target='_blank'
-              rel='noopener'>https://lnkd.in/gHwdM2ZB</a>), I had shared a perspective around how attention scarcity
+              objectively”</em>. In a recent <a href='https://lnkd.in/gHwdM2ZB' target='_blank'
+              rel='noopener'>LinkedIn post</a>, I had shared a perspective around how attention scarcity
               results in poor listening. In a similar vein, writing succinctly is particularly important today, given
               the deluge of content published online. Don’t we all cringe seeing yet another 10+ pager to read or
               books that are several hundred pages long. I penned down my musings on the subject.

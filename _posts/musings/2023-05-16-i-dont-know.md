@@ -48,7 +48,7 @@ last_modified_at: 2026-12-13
 
 <p class="indent">Brown’s quote would perhaps be best suited to close this 1-pager:</p>
 
-<blockquote class="exec closing"><p><em>Vulnerability is the birthplace of innovation, creativity and change.</em></p></blockquote>
+<p class="centered quote"><em>Vulnerability is the birthplace of innovation, creativity and change.</em></p>
 
 <div class="popup note" id="pop-note-risk" data-pop="note-risk" role="dialog" aria-modal="true" aria-label="Note 1" hidden><div class="popup-card" tabindex="-1"><button class="popup-close" type="button" aria-label="Close">&times;</button>
 <ul class="notes"><li class="fn" id="note-risk">
@@ -88,6 +88,9 @@ last_modified_at: 2026-12-13
 .post-content blockquote { border: 0; padding: 0; color: #000; font-size: 16px; letter-spacing: 0; font-style: normal; }
 .post-content blockquote > p { margin-bottom: 0; }
 .post-content blockquote.exec { clear: right; margin: 0 6.8% 15px 6.8%; font-size: 14px; line-height: 1.5; }
+/* the closing quote: centred, a size smaller */
+.post-content p.centered { text-align: center !important; text-align-last: center; hyphens: manual; -webkit-hyphens: manual; }
+.post-content p.centered.quote { font-size: 14px; line-height: 1.5; }
 
 /* ---------- the picture: right, from the paragraph's second line, text wrapping on its left (as in the PDF) ---------- */
 .post-content .fig-drop-r { float: right; width: 0; height: 1.5em; }
@@ -148,7 +151,7 @@ html.pop-open { overflow: hidden; }
       title.style.fontSize = size + 'px';
       var oneLine = function () { return title.getBoundingClientRect().height < size * 1.5; };
       while (!oneLine() && size > 22) { size -= 0.5; title.style.fontSize = size + 'px'; }
-      title.style.fontSize = (size * 0.85) + 'px';   /* then 85% of the size that fits on one line */
+      title.style.fontSize = (size * 0.75) + 'px';   /* then 75% of the size that fits on one line */
     };
     fit();
     window.addEventListener('resize', fit);

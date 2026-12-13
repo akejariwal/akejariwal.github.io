@@ -158,14 +158,14 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   text-align: right !important;
 }
 
-/* Publications, then Musings: 7 mm between the two links, and the end of "Musings"
+/* Publications, then Musings: 5 mm between the two links, and the end of "Musings"
    on the text boundary (the right edge of the text column) */
 .custom-header .site-nav .trigger {
   display: flex !important;
   flex-direction: row !important;
   justify-content: flex-end !important;
   align-items: baseline !important;
-  gap: 7mm !important;
+  gap: 5mm !important;
 }
 
 /* Publications and Musings: same font size and line box as "AI Research & Systems" */
@@ -181,7 +181,7 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
 /* ...and the same gap to the bottom of the photo tile as the title has,
    so both sit on the same baseline: (72 - 42 - 24) / 2 = 3px.
    The -1px right margin takes back the 1px of letter-spacing that follows each link's
-   last letter, so the gap between the words is exactly 7 mm and the "s" of "Musings"
+   last letter, so the gap between the words is exactly 5 mm and the "s" of "Musings"
    ends exactly on the text boundary. */
 .custom-header .site-nav .page-link {
   display: block !important;

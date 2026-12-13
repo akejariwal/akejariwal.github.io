@@ -168,7 +168,7 @@ Sutton doubts LLMs have world models at all; Dwarkesh thinks they do. Either way
 
 /* Post title: shrink just enough to sit on one line within the text column (desktop; minima keeps its own size <= 800px) */
 @media screen and (min-width: 801px) {
-  .post-header .post-title { font-size: 28px; white-space: normal; }
+  .post-header .post-title { font-size: 23.8px; white-space: normal; }
 }
 
 /* Sub-bullets: unfilled circles */
@@ -245,6 +245,7 @@ Sutton doubts LLMs have world models at all; Dwarkesh thinks they do. Either way
     title.style.fontSize = size + 'px';
     var oneLine = function () { return title.getBoundingClientRect().height < size * 1.5; };
     while (!oneLine() && size > 22) { size -= 0.5; title.style.fontSize = size + 'px'; }
+    title.style.fontSize = (size * 0.85) + 'px';   /* then 85% of the size that fits on one line */
   };
   fit();
   window.addEventListener('resize', fit);

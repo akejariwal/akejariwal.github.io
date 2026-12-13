@@ -508,7 +508,7 @@ For agent swarms, the test of all these choices is the cost, latency and reliabi
 
 /* Post title: no-JS fallback size that keeps the title on one line; the script below fine-tunes it */
 @media screen and (min-width: 801px) {
-  .post-header .post-title { font-size: 35.7px; white-space: normal; }
+  .post-header .post-title { font-size: 31.5px; white-space: normal; }
 }
 
 /* Superscripts open the pop-up that explains a term; bracketed numbers link to sources */
@@ -673,7 +673,7 @@ html.pop-open { overflow: hidden; }
       title.style.fontSize = size + 'px';
       var oneLine = function () { return title.getBoundingClientRect().height < size * 1.5; };
       while (!oneLine() && size > 22) { size -= 0.5; title.style.fontSize = size + 'px'; }
-      title.style.fontSize = (size * 0.85) + 'px';   /* then 85% of the size that fits on one line */
+      title.style.fontSize = (size * 0.75) + 'px';   /* then 75% of the size that fits on one line */
     };
     fit();
     window.addEventListener('resize', fit);

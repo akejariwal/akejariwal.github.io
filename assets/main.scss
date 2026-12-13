@@ -207,16 +207,16 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   }
 }
 
-/* Titles of individual posts (not the post lists): 85% of minima's sizes, 42 -> 35.7 px and, at 800 px and below,
-   36 -> 30.6 px. Posts whose own script fits the title to one line set 85% of the fitted size; their own
+/* Titles of individual posts (not the post lists): 75% of minima's sizes, 42 -> 31.5 px and, at 800 px and below,
+   36 -> 27 px. Posts whose own script fits the title to one line set 75% of the fitted size; their own
    no-JS sizes (same selector, later in the page) still apply. */
 .post-header .post-title {
-  font-size: 35.7px;
+  font-size: 31.5px;
 }
 
 @media screen and (max-width: 800px) {
   .post-header .post-title {
-    font-size: 30.6px;
+    font-size: 27px;
   }
 }
 

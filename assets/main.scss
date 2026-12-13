@@ -336,22 +336,23 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   margin-bottom: 0 !important;
 }
 
-/* An image in a musing's description (the picture at the top of the LinkedIn post): half the text width, centred,
-   with tight gaps around it - the -6px top margin pulls into the paragraph's 10px, leaving 4px above and 4px below */
+/* An image in a musing's description (the picture at the top of the LinkedIn post): 60% of the text width (75% on
+   phones), centred, with tight gaps around it - the -6px top margin pulls into the paragraph's 10px, leaving 4px
+   above and 4px below */
 .post-card-excerpt .desc-fig {
   margin: -6px 0 4px 0;
 }
 
 .post-card-excerpt .desc-fig img {
   display: block;
-  width: 50%;
+  width: 60%;
   height: auto;
   margin: 0 auto;
 }
 
-/* Phones: the full text width, so the picture does not shrink to a thumbnail */
+/* Phones */
 @media screen and (max-width: 600px) {
   .post-card-excerpt .desc-fig img {
-    width: 100%;
+    width: 75%;
   }
 }

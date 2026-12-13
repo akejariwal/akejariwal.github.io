@@ -8,8 +8,8 @@ description: "Every so often, one reads something and feels <em>“Hmmm. This se
               different writings. Having said that, it gets a bit annoying (and feels quite inefficient) when this
               happens on a routine basis. In my experience, this is indeed the case when reading news articles or
               technical/management pieces. Citations, while absolutely necessary, in their current formats do not help
-              with minimizing content duplication, which in turn exacerbates the content deluge. To this end, I have
-              penned my musings on the subject thus far.
+              with minimizing content duplication, which in turn exacerbates the content deluge. I penned down my
+              musings on the subject.
               \n\nThanks to <a href='https://www.linkedin.com/in/bikashsharma/' target='_blank'
               rel='noopener'>Bikash</a>, <a href='https://www.linkedin.com/in/nikhil-johri/' target='_blank'
               rel='noopener'>Nikhil</a>, <a href='https://www.linkedin.com/in/yassarazam/' target='_blank'

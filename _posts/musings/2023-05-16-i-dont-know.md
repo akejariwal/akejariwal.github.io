@@ -6,8 +6,8 @@ description: "Often, be it in social settings or in meetings at work, one ends u
               what was shared. In other words, we feel the other person chimed in for the heck of it and didn’t seem
               to have the relevant background/experience and/or didn't have a well thought out story. Of course,
               others may feel the same for us. Unfortunately, in my personal experience, it’s seldom that folks
-              acknowledge <em>“I don’t know”</em> or preface so before conjecturing. To this end, I have penned my
-              musings on the subject thus far.
+              acknowledge <em>“I don’t know”</em> or preface so before conjecturing. I penned down my musings on the
+              subject.
               \n\nThanks to <a href='https://www.linkedin.com/in/yassarazam/' target='_blank'
               rel='noopener'>Yassar</a>, <a href='https://www.linkedin.com/in/bikashsharma/' target='_blank'
               rel='noopener'>Bikash</a>, <a href='https://www.linkedin.com/in/eduard-tyantov-9924a6a8/'

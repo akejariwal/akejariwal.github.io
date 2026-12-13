@@ -8,8 +8,8 @@ description: "Over half a century back, H. Simon had famously remarked: <em>“.
               etc. The aforementioned scarcity also results in poor listening.\n\nOn reading <a
               href='https://www.linkedin.com/in/melissadaimler/' target='_blank' rel='noopener'>Melissa</a>’s
               <em>“Listening Is an Overlooked Leadership Tool”</em> a while back, I researched the topic of
-              ‘Listening’. I have captured the journey thus far - the readings, experience around figuring the sweet
-              spot for airtime and marginal value add. 
+              ‘Listening’. I captured the journey - the readings, experience around figuring the sweet spot for
+              airtime and marginal value add.
               \n\nThanks to <a href='https://www.linkedin.com/in/adammgrant/' target='_blank'
               rel='noopener'>Adam Grant</a> for sharing pointers to recent work, <a
               href='https://www.linkedin.com/in/karrenknowlton/' target='_blank' rel='noopener'>Karren</a> for the

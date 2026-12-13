@@ -8,8 +8,7 @@ description: "Akin to intentional listening, writing helps with understanding an
               rel='noopener'>https://lnkd.in/gHwdM2ZB</a>), I had shared a perspective around how attention scarcity
               results in poor listening. In a similar vein, writing succinctly is particularly important today, given
               the deluge of content published online. Don’t we all cringe seeing yet another 10+ pager to read or
-              books that are several hundred pages long. To this end, I have penned my musings on the subject thus
-              far.
+              books that are several hundred pages long. I penned down my musings on the subject.
               \n\nThanks to <a href='https://www.linkedin.com/in/bhaskarmehta/' target='_blank'
               rel='noopener'>Bhaskar</a>, <a href='https://www.linkedin.com/in/sourav-chatterji/' target='_blank'
               rel='noopener'>Sourav</a>, <a href='https://www.linkedin.com/in/yassarazam/' target='_blank'

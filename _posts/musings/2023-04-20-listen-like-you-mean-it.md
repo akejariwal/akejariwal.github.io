@@ -5,12 +5,20 @@ date: 2023-04-20
 description: "Over half a century back, H. Simon had famously remarked: <em>“... a wealth of information creates a
               poverty of attention ...”</em>. Attention scarcity crisis could not be worse today in the Internet age,
               esp., with a multitude of streams of social media, meeting overload, ballooning # and length of docs
-              etc. The aforementioned scarcity also results in poor listening.\n\nOn reading Melissa’s <em>“Listening
-              Is an Overlooked Leadership Tool”</em> a while back, I researched the topic of ‘Listening’. I have
-              captured the journey thus far - the readings, experience around figuring the sweet spot for airtime and
-              marginal value add - in this post. Excited to share with you - feedback welcome!\n\nThanks to Adam Grant
-              for sharing pointers to recent work, Karren for the expert feedback and Bhaskar, Sourav, Yassar, Bikash,
-              Eduard for providing feedback on the writeup."
+              etc. The aforementioned scarcity also results in poor listening.\n\nOn reading <a
+              href='https://www.linkedin.com/in/melissadaimler/' target='_blank' rel='noopener'>Melissa</a>’s
+              <em>“Listening Is an Overlooked Leadership Tool”</em> a while back, I researched the topic of
+              ‘Listening’. I have captured the journey thus far - the readings, experience around figuring the sweet
+              spot for airtime and marginal value add - in this post. Excited to share with you - feedback
+              welcome!\n\nThanks to <a href='https://www.linkedin.com/in/adammgrant/' target='_blank'
+              rel='noopener'>Adam Grant</a> for sharing pointers to recent work, <a
+              href='https://www.linkedin.com/in/karrenknowlton/' target='_blank' rel='noopener'>Karren</a> for the
+              expert feedback and <a href='https://www.linkedin.com/in/bhaskarmehta/' target='_blank'
+              rel='noopener'>Bhaskar</a>, <a href='https://www.linkedin.com/in/sourav-chatterji/' target='_blank'
+              rel='noopener'>Sourav</a>, <a href='https://www.linkedin.com/in/yassarazam/' target='_blank'
+              rel='noopener'>Yassar</a>, <a href='https://www.linkedin.com/in/bikashsharma/' target='_blank'
+              rel='noopener'>Bikash</a>, <a href='https://www.linkedin.com/in/eduard-tyantov-9924a6a8/'
+              target='_blank' rel='noopener'>Eduard</a> for providing feedback on the writeup."
 categories: [musings, listening, leadership]
 author: Arun Kejariwal
 last_modified_at: 2026-12-13

@@ -9,8 +9,8 @@ description: "Over half a century back, H. Simon had famously remarked: <em>“.
               href='https://www.linkedin.com/in/melissadaimler/' target='_blank' rel='noopener'>Melissa</a>’s
               <em>“Listening Is an Overlooked Leadership Tool”</em> a while back, I researched the topic of
               ‘Listening’. I have captured the journey thus far - the readings, experience around figuring the sweet
-              spot for airtime and marginal value add - in this post. Excited to share with you - feedback
-              welcome!\n\nThanks to <a href='https://www.linkedin.com/in/adammgrant/' target='_blank'
+              spot for airtime and marginal value add. 
+              \n\nThanks to <a href='https://www.linkedin.com/in/adammgrant/' target='_blank'
               rel='noopener'>Adam Grant</a> for sharing pointers to recent work, <a
               href='https://www.linkedin.com/in/karrenknowlton/' target='_blank' rel='noopener'>Karren</a> for the
               expert feedback and <a href='https://www.linkedin.com/in/bhaskarmehta/' target='_blank'
@@ -18,7 +18,7 @@ description: "Over half a century back, H. Simon had famously remarked: <em>“.
               rel='noopener'>Sourav</a>, <a href='https://www.linkedin.com/in/yassarazam/' target='_blank'
               rel='noopener'>Yassar</a>, <a href='https://www.linkedin.com/in/bikashsharma/' target='_blank'
               rel='noopener'>Bikash</a>, <a href='https://www.linkedin.com/in/eduard-tyantov-9924a6a8/'
-              target='_blank' rel='noopener'>Eduard</a> for providing feedback on the writeup."
+              target='_blank' rel='noopener'>Eduard</a> for providing feedback."
 categories: [musings, listening, leadership]
 author: Arun Kejariwal
 last_modified_at: 2026-12-13

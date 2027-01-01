@@ -1,7 +1,7 @@
 {%- comment -%}
   A year's reading list: one cell per month, newest first, 3 columns, with "[month]" centred under the month's cover(s).
   The months come from the post's front matter (`readings`); the covers are in assets/images/readings/<year>/, the year
-  being the first word of the title. A cover with a `link` (a book) links to it; papers have none.
+  being the first word of the title. A cover with a `link` (a book's Amazon page, a paper's SSRN page) links to it.
 {%- endcomment -%}
 {%- assign covers = page.title | split: " " | first | prepend: "/assets/images/readings/" | append: "/" -%}
 <div class="readings-grid">

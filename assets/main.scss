@@ -379,7 +379,7 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
 }
 
 /* A year's reading list: 4 rows x 3 columns, one cell per month, with "[month]" centred under the month's cover(s).
-   Each cover sits in a .readings-cover: a link for a book, a span for a paper.
+   Each cover sits in a .readings-cover: a link (Amazon for a book, SSRN for a paper) or, without one, a span.
    Covers are 168px high, less on narrow screens, where the widest cover has to fit its cell. Two titles in a month
    stand side by side, scaled down together if they don't fit; of three, the first keeps the full height and the other
    two are stacked beside it. */

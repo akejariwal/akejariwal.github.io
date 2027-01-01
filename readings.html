@@ -1,0 +1,15 @@
+---
+layout: default
+title: Readings
+permalink: /readings/
+---
+
+<h1 id="readings">Readings</h1>
+
+<ul class="readings-years">
+  {%- for post in site.posts -%}
+  {%- if post.categories contains "readings" %}
+  <li class="post-card-title"><a href="{{ post.url | relative_url }}">{{ post.title | split: " " | first }}</a></li>
+  {%- endif -%}
+  {%- endfor %}
+</ul>

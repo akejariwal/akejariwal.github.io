@@ -1,0 +1,20 @@
+{%- comment -%}
+  A year's reading list: one cell per month, newest first, 3 columns, with "[month]" centred under the month's cover(s).
+  The months come from the post's front matter (`readings`); the covers are in assets/images/readings/<year>/, the year
+  being the first word of the title. A cover with a `link` (a book) links to it; papers have none.
+{%- endcomment -%}
+{%- assign covers = page.title | split: " " | first | prepend: "/assets/images/readings/" | append: "/" -%}
+<div class="readings-grid">
+  {%- for m in page.readings -%}
+  <figure class="readings-month">
+    <div class="readings-covers{% if m.covers.size == 3 %} three{% endif %}">
+      {%- for b in m.covers -%}
+      {%- if b.link -%}<a class="readings-cover" href="{{ b.link }}" target="_blank" rel="noopener">{%- else -%}<span class="readings-cover">{%- endif -%}
+      <img src="{{ b.image | prepend: covers | relative_url }}" alt="{{ b.alt | escape }}" title="{{ b.alt | escape }}">
+      {%- if b.link -%}</a>{%- else -%}</span>{%- endif -%}
+      {%- endfor -%}
+    </div>
+    <figcaption>[{{ m.month }}]</figcaption>
+  </figure>
+  {%- endfor -%}
+</div>

@@ -20,12 +20,12 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   display: flex !important;
   flex-wrap: wrap !important;   /* on very narrow screens the right column drops below */
   justify-content: space-between !important;
-  align-items: center !important;
+  align-items: flex-start !important;   /* the photo's and the logo's top edges line up */
   gap: 12px 24px !important;
   /* Vertical padding only, so the wrapper's side padding still applies and the
      header's right edge matches the text boundary of the page content */
   padding-top: 24px !important;
-  padding-bottom: 24px !important;
+  padding-bottom: 12px !important;      /* below the Readings line, which hangs under the photo tile */
 }
 
 /* minima's .wrapper clearfix (::after) would become an extra flex item and,
@@ -107,14 +107,15 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   color: #666 !important;
 }
 
-/* Right column: logo on top, Publications at the bottom.
-   Same height as the photo tile, so the logo's top edge = the photo's top edge. */
+/* Right column: logo on top, then Publications and Musings, then Readings on its own line.
+   One line taller than the photo tile, so Publications and Musings stay level with the subtitle
+   and Readings sits just below the tile. */
 .header-right {
   display: flex !important;
   flex-direction: column !important;
   align-items: flex-end !important;      /* right edges sit on the text boundary */
   justify-content: space-between !important;
-  height: $header-tile-size !important;
+  height: $header-tile-size + $header-title-lh !important;
   margin-left: auto !important;
 }
 
@@ -168,7 +169,7 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   gap: 3mm !important;
 }
 
-/* Publications and Musings: set exactly like the subtitle "AI Research, Agents & Infrastructure"
+/* Publications, Musings and Readings: set exactly like the subtitle "AI Research, Agents & Infrastructure"
    (.profile-title): same font, size, weight, line box, colour and letter-spacing */
 .site-nav .page-link {
   font-family: "Iowan Old Style", Georgia, serif !important;
@@ -186,6 +187,11 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
   display: block !important;
   padding: 0 !important;
   margin: 0 0 (($header-tile-size - $header-name-lh - $header-title-lh) * 0.5) 0 !important;
+}
+
+/* Readings, on the line below Musings: same type as above, but no gap of its own below */
+.custom-header .site-nav .page-link-readings {
+  margin: 0 !important;
 }
 
 .site-nav .page-link:hover {
@@ -354,5 +360,98 @@ $logo-ink-w: 5876;  $logo-ink-h: 4934;
 @media screen and (max-width: 600px) {
   .post-card-excerpt .desc-fig img {
     width: 75%;
+  }
+}
+
+/* Readings page: a bulleted list of years, newest first, in the post titles' typeface at 85% of their size and not
+   bold. The left margin lines the bullets up with the page heading. */
+.readings-years {
+  margin: 24px 0 0 19px;
+}
+
+.readings-years li {
+  font-size: 1.275rem !important; /* 20.4px */
+  font-weight: 400 !important;
+}
+
+.readings-years li + li {
+  margin-top: 12px !important;
+}
+
+/* A year's reading list: 4 rows x 3 columns, one cell per month, with "[month]" centred under the month's cover(s).
+   Each cover sits in a .readings-cover: a link for a book, a span for a paper.
+   Covers are 168px high, less on narrow screens, where the widest cover has to fit its cell. Two titles in a month
+   stand side by side, scaled down together if they don't fit; of three, the first keeps the full height and the other
+   two are stacked beside it. */
+.readings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 24px;
+  margin-top: 8px;
+}
+
+.readings-month {
+  container-type: inline-size;
+  margin: 0;
+}
+
+.readings-covers {
+  --cover-h: min(168px, 128cqw);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  height: var(--cover-h);
+}
+
+.readings-cover {
+  display: block;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.readings-cover img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: var(--cover-h);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+
+.readings-covers.three {
+  --set-h: min(var(--cover-h), (100cqw - 8px) / 1.17);
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: repeat(2, calc((var(--set-h) - 8px) / 2));
+  align-content: end;
+  align-items: stretch;
+}
+
+.readings-covers.three img {
+  height: calc((var(--set-h) - 8px) / 2);
+  max-width: none;
+  max-height: none;
+}
+
+.readings-covers.three .readings-cover:first-child {
+  grid-row: 1 / span 2;
+}
+
+.readings-covers.three .readings-cover:first-child img {
+  height: var(--set-h);
+}
+
+.readings-month figcaption {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #333;
+  text-align: center !important;
+}
+
+@media screen and (max-width: 600px) {
+  .readings-grid {
+    gap: 24px 12px;
   }
 }

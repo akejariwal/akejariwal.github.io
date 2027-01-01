@@ -3,17 +3,19 @@ layout: default
 ---
 {%- comment -%}
   minima 2.5.1's post layout without the "• author" byline after the date. The author is still in each page's
-  metadata (jekyll-seo-tag uses page.author / site.author).
+  metadata (jekyll-seo-tag uses page.author / site.author). Reading lists (category "readings") show the title alone.
 {%- endcomment -%}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    {%- unless page.categories contains "readings" %}
     <p class="post-meta">
       <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         {{ page.date | date: date_format }}
       </time></p>
+    {%- endunless %}
   </header>
 
   <div class="post-content e-content" itemprop="articleBody">
